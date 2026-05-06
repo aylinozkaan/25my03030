@@ -1,0 +1,5 @@
+package com.example.aylin_nisa_ozkan_25my03030
+
+import io.flutter.embedding.android.FlutterActivity
+
+class MainActivity : FlutterActivity()
